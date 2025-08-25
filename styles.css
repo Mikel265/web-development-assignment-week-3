@@ -1,0 +1,76 @@
+/* ====== Global Styles ====== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ====== Header ====== */
+.header {
+  background: #0078d7;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ====== Navbar ====== */
+.navbar {
+  background: #333;
+  padding: 10px;
+  text-align: center;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* ====== Main Content ====== */
+main {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+/* ====== Card Section (Box Model) ====== */
+.card {
+  background: white;
+  border: 2px solid #ccc;   /* Border */
+  padding: 15px;            /* Padding */
+  margin: 10px;             /* Margin */
+  border-radius: 8px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+.card h2 {
+  margin-top: 0;
+}
+
+/* ====== Button Styling ====== */
+.btn {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.btn:hover {
+  background: #005fa3;
+}
+
+/* ====== Footer ====== */
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
